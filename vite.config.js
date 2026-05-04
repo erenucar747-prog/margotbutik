@@ -5,10 +5,10 @@ import { defineConfig } from "vite";
 const root = fileURLToPath(new URL(".", import.meta.url));
 
 export default defineConfig({
-  // GitHub Pages serves the site under https://<user>.github.io/margot/
+  // GitHub Pages serves the site under https://<user>.github.io/margotbutik/
   // so all absolute asset URLs need this prefix. Vite rewrites
-  // /styles.css → /margot/styles.css automatically when base is set.
-  base: "/margot/",
+  // /styles.css → /margotbutik/styles.css automatically when base is set.
+  base: "/margotbutik/",
   build: {
     target: "es2020",
     cssCodeSplit: false,
