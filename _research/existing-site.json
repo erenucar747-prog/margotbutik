@@ -1,0 +1,14 @@
+{
+  "status": "OFFLINE",
+  "url": "https://www.margotbutik.com",
+  "scrape_date": "2026-05-04",
+  "page_title": "(blank)",
+  "rendered_message_verbatim": "Erişmeye çalıştığınız internet sitesi geçici olarak servis dışıdır.",
+  "platform_detected": "Ideasoft (Turkish e-commerce SaaS — service-out page branding visible)",
+  "evidence_screenshot": "_research/_screenshots/site-existing-home.png",
+  "implications": [
+    "Existing margotbutik.com is currently down and serves an Ideasoft 'service out' page, with no recoverable product/content data.",
+    "This validates the user's request to build a new premium replacement site — there is no functional incumbent to compete with right now.",
+    "The user should be informed that we couldn't extract product/price/copy data from the existing site."
+  ]
+}

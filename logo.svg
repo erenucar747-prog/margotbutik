@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="Margot Butik">
+  <title>Margot Butik</title>
+  <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Stylized scallop shell line-art, 7 ribs converging at base hinge -->
+    <path d="M110 168 Q40 130 40 78 Q40 50 64 38 Q86 28 110 60 Q134 28 156 38 Q180 50 180 78 Q180 130 110 168 Z"/>
+    <path d="M110 168 Q92 132 76 92 Q66 66 64 38" />
+    <path d="M110 168 Q102 132 92 88 Q86 60 80 36" />
+    <path d="M110 168 V60" />
+    <path d="M110 168 Q118 132 128 88 Q134 60 140 36" />
+    <path d="M110 168 Q128 132 144 92 Q154 66 156 38" />
+    <!-- bottom hinge accent -->
+    <path d="M96 168 Q110 178 124 168" />
+  </g>
+</svg>

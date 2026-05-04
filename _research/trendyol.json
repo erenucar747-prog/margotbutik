@@ -1,0 +1,21 @@
+{
+  "status": "PENDING_URL",
+  "scrape_date": "2026-05-04",
+  "evidence_from_search": {
+    "search_url_attempted": "https://www.trendyol.com/sr?q=margot+butik",
+    "evidence_screenshot": "_research/_screenshots/trendyol-search.png",
+    "header_visible": "Margot Butik 14+ Ürün",
+    "filters_visible": [
+      "Büyük Beden T-shirt",
+      "Büyük Beden Elbise",
+      "Bikini Takımı",
+      "Elbise",
+      "Kazak"
+    ],
+    "note": "Search confirms a seller named 'Margot Butik' exists on Trendyol with 14+ products. Direct seller URL slug not derivable from search result; need user to share the exact magaza URL from their Instagram bio link."
+  },
+  "ask_user_for": [
+    "Full Trendyol store URL (e.g. https://www.trendyol.com/magaza/<actual-slug>-m-<id>)",
+    "OR a screenshot of the Trendyol store front showing all products + prices"
+  ]
+}

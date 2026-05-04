@@ -1,0 +1,24 @@
+{
+  "name": "margotbutik",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Margot Butik — Maltepe Kadın Giyim Mağazası — kurumsal web sitesi",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "lint": "eslint .",
+    "format": "prettier --write \"**/*.{js,css,html,md}\"",
+    "format:check": "prettier --check \"**/*.{js,css,html,md}\"",
+    "images": "node scripts/build-images.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.16.0",
+    "eslint": "^9.16.0",
+    "globals": "^15.13.0",
+    "prettier": "^3.4.2",
+    "sharp": "^0.33.5",
+    "vite": "^6.0.3"
+  }
+}

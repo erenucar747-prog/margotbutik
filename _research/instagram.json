@@ -1,0 +1,44 @@
+{
+  "status": "BLOCKED",
+  "url": "https://www.instagram.com/margotbutik/",
+  "scrape_date": "2026-05-04",
+  "reason": "Instagram redirected to login wall (instagram.com/accounts/login/) without rendering any profile content. Cannot scrape feed posts, captions, or stories without authenticated session.",
+  "data_recovered_from_user_screenshot": {
+    "source_note": "User provided one screenshot of the Instagram profile in chat. Data below is verbatim from that screenshot only — no extra inference.",
+    "evidence_screenshot": "User-supplied chat image (Margot @margotbutik profile, 2026-05-04 21:13)",
+    "handle": "@margotbutik",
+    "display_name": "Margot",
+    "category_label": "Giyim (Marka)",
+    "post_count": 215,
+    "follower_count": 1126,
+    "following_count": 5,
+    "bio_lines_verbatim": [
+      "💥 10.YIL 💥 1000'lerce Memnun Müşteri 💥",
+      "✨ Evden Satmıyoruz☺",
+      "✨ Adresimiz Belli, Mağazadan Güvenle Alışveriş Yapıyorsunuz✨"
+    ],
+    "links_visible": [
+      "www.trendyol.com/magaza/m... (truncated)",
+      "ve 1 diğer (truncated, second link not visible)"
+    ],
+    "highlights_visible": [
+      "Slzden Gele... (Sizden Gelenler — customer photos/testimonials saved here)",
+      "Trendyol",
+      "Web"
+    ],
+    "highlight_cover_text_partial": "ARGOT AURELA ÜDAR - İÇERENK U CAD. NO: 7 KÖY/ATA... (partially obscured highlight cover text — but actual store address from GMaps is Maltepe, not Üsküdar/Ataşehir, so this highlight may reference an old or alternate location)",
+    "profile_pic_description": "Navy blue circular logo with cream shell icon and 'MARGOT CLOTHING & BAGS' text",
+    "reels_thumbnails_visible": [
+      "Reel 1: Older man (likely a customer testimonial or travel content)",
+      "Reel 2: Store interior with clothing on hangers",
+      "Reel 3: Albanian flag + Skanderbeg statue (likely a Tirana trip / travel-style content)"
+    ]
+  },
+  "implications_for_site": [
+    "10 years in business — verified directly from bio (used as anniversary credibility marker)",
+    "Strong physical-store positioning — bio explicitly says 'Evden Satmıyoruz, Adresimiz Belli' (We don't sell from home; our address is public)",
+    "Clear retail credibility messaging — '1000lerce Memnun Müşteri' (thousands of satisfied customers)",
+    "Trendyol presence confirmed — link in bio (full URL pending from user)",
+    "We CANNOT pull post captions, product names, prices, or detailed customer testimonials from Instagram. Need user to either log in for us, send screenshots of feed posts, or share Trendyol/other source for product list."
+  ]
+}

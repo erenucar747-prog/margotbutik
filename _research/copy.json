@@ -1,0 +1,331 @@
+{
+  "_meta": {
+    "version": 1,
+    "compiled_date": "2026-05-04",
+    "language": "tr-TR",
+    "tone": "Premium butik — sıcak, güvenilir, mağaza-odaklı. Kısa cümleler, aktif çatı.",
+    "every_string_traceable": true,
+    "forbidden_phrases_check": "DONE — no Italy/Italian/Milan/Made in Italy/🇮🇹 in any string below"
+  },
+  "site": {
+    "title": "Margot Butik — Maltepe Kadın Giyim",
+    "description": "Maltepe'de 10 yıldır kadın giyim. Şık ceket, elbise, tunik, takım. Mağazadan güvenle alışveriş.",
+    "language": "tr",
+    "primary_locale": "tr-TR",
+    "source_ids": ["src-001", "src-004", "src-020", "src-050"]
+  },
+  "sitemap": [
+    "index.html",
+    "hakkimizda.html",
+    "urunler.html",
+    "iletisim.html"
+  ],
+  "sitemap_excluded": {
+    "yorumlar.html": "Excluded: GMaps reviews are 5★ ratings with no text. Iron rule — no fabricated quotes. Aggregate rating badges instead live on homepage."
+  },
+  "global": {
+    "brand_name": { "value": "Margot Butik", "source_ids": ["src-001"] },
+    "brand_short": { "value": "Margot", "source_ids": ["src-002"] },
+    "tagline": { "value": "TARZINIZ KONUŞULACAK", "source_ids": ["src-010"] },
+    "logo": { "value": "_research/assets/logo-mark.jpg", "source_ids": ["src-600"] },
+    "phone_display": { "value": "0549 352 44 26", "source_ids": ["src-021"] },
+    "phone_tel_link": { "value": "tel:+905493524426", "source_ids": ["src-021"] },
+    "whatsapp_link": { "value": "https://wa.me/905493524426", "source_ids": ["src-021"] },
+    "address_oneline": { "value": "Feyzullah, Mimar Sinan Cd. No: 10/B, 34843 Maltepe/İstanbul", "source_ids": ["src-020"] },
+    "gmaps_embed_url": { "value": "https://www.google.com/maps/embed/v1/place?q=place_id:0x14cac768e7fb6f93:0x463f1d34435adb24", "source_ids": ["src-024"] },
+    "instagram_url": { "value": "https://www.instagram.com/margotbutik/", "source_ids": ["src-002"] },
+    "trendyol_url": { "value": "https://www.trendyol.com/magaza/m-a-r-g-o-t-m-996449", "source_ids": ["src-042"] },
+    "footer_copyright": { "value": "© 2026 Margot Butik · Tüm hakları saklıdır.", "source_ids": ["src-001"] }
+  },
+  "nav": {
+    "items": [
+      { "label": "Ana Sayfa", "href": "/" },
+      { "label": "Hakkımızda", "href": "/hakkimizda.html" },
+      { "label": "Ürünler", "href": "/urunler.html" },
+      { "label": "İletişim", "href": "/iletisim.html" }
+    ]
+  },
+  "pages": {
+    "index": {
+      "hero": {
+        "eyebrow": { "value": "MALTEPE · 10. YIL", "source_ids": ["src-020", "src-050"] },
+        "h1": { "value": "Margot Butik", "source_ids": ["src-001"] },
+        "h1_secondary": { "value": "TARZINIZ KONUŞULACAK", "source_ids": ["src-010"] },
+        "subheadline": { "value": "Maltepe'nin butiği. Şık ceket, elbise, tunik ve takım koleksiyonu — mağazada görüp dokunarak seçin.", "source_ids": ["src-004", "src-052", "src-200", "src-201", "src-202", "src-204"] },
+        "cta_primary": { "label": "Mağazaya Yol Tarifi", "href_source_id": "src-024", "source_ids": ["src-020"] },
+        "cta_secondary": { "label": "WhatsApp ile Yaz", "href_source_id": "src-021", "source_ids": ["src-500"] },
+        "background_image_file": "_research/assets/storefront-day.jpg",
+        "background_source_ids": ["src-601"]
+      },
+      "marquee_strip": {
+        "items": [
+          { "value": "10. YIL", "source_ids": ["src-050"] },
+          { "value": "1000'lerce Memnun Müşteri", "source_ids": ["src-051"] },
+          { "value": "Mağazadan Güvenle Alışveriş", "source_ids": ["src-052"] },
+          { "value": "Google 5.0 ★", "source_ids": ["src-040"] },
+          { "value": "Trendyol 9.6 / 10", "source_ids": ["src-042"] },
+          { "value": "Maltepe / Mimar Sinan Cd.", "source_ids": ["src-020"] }
+        ]
+      },
+      "value_props": [
+        {
+          "headline": "Mağazadan Satıyoruz",
+          "body": "Evden satmıyoruz. Adresimiz belli — Maltepe'de mağazamızda görüp deneyerek alıyorsunuz.",
+          "source_ids": ["src-052", "src-020", "src-060"]
+        },
+        {
+          "headline": "10. Yıl, Aynı Yer",
+          "body": "On yıldır aynı vitrinde aynı özenle. Binlerce müşteri buradan giyindi.",
+          "source_ids": ["src-050", "src-051"]
+        },
+        {
+          "headline": "Hem Mağaza, Hem Online",
+          "body": "Mağazada kredi/banka kartı, online'da EFT veya Kapıda Ödeme (50 TL). Trendyol mağazamız 9.6 puanla aktif.",
+          "source_ids": ["src-064", "src-065", "src-042"]
+        }
+      ],
+      "categories_grid": {
+        "heading": "Koleksiyon",
+        "subheading": "Mağazada bulabileceklerinizden bir seçki",
+        "items": [
+          { "label": "Ceket & Trenç", "source_ids": ["src-200"], "image_source_id": "src-100" },
+          { "label": "Elbise", "source_ids": ["src-202"], "image_source_id": "src-105" },
+          { "label": "Tunik & Bluz", "source_ids": ["src-201"], "image_source_id": "src-104" },
+          { "label": "Takım", "source_ids": ["src-204"], "image_source_id": "src-118" },
+          { "label": "Pantolon", "source_ids": ["src-203"], "image_source_id": "src-115" },
+          { "label": "Hediyelik", "source_ids": ["src-206"], "image_source_id": "src-102" }
+        ]
+      },
+      "featured_products": {
+        "heading": "Öne Çıkan Parçalar",
+        "subheading": "Trendyol mağazamızdan — fiyat etiketleri net.",
+        "product_idxs_to_show": [1, 6, 16, 19, 22, 23, 24, 5],
+        "view_all_label": "Tüm Ürünleri Gör",
+        "view_all_href": "/urunler.html",
+        "source_ids": ["src-100", "src-105", "src-115", "src-118", "src-121", "src-122", "src-123", "src-104"]
+      },
+      "trust_badges": {
+        "heading": "Güveniniz Bizim Sermayemiz",
+        "items": [
+          { "metric": "5.0 / 5", "label": "Google Yorumları", "source_ids": ["src-040"] },
+          { "metric": "9.6 / 10", "label": "Trendyol Mağaza Puanı", "source_ids": ["src-042"] },
+          { "metric": "10. YIL", "label": "Aynı Adreste", "source_ids": ["src-050"] },
+          { "metric": "1.126", "label": "Instagram Takipçi", "source_ids": ["src-044"] }
+        ],
+        "footnote": "Yorum metni göstermiyoruz çünkü Google Maps'teki değerlendirmeler yıldız bırakmakla sınırlı. Sayılar gerçek, kaynaklı ve doğrulanabilir.",
+        "show_footnote": false
+      },
+      "store_visit": {
+        "heading": "Mağazaya Bekliyoruz",
+        "address_line": "Feyzullah, Mimar Sinan Cd. No: 10/B, Maltepe / İstanbul",
+        "address_source_ids": ["src-020"],
+        "hours_summary": "Pzt – Cmt 09:00 – 20:00 · Pazar Kapalı",
+        "hours_source_ids": ["src-030", "src-031", "src-032", "src-033", "src-034", "src-035", "src-036"],
+        "phone": "0549 352 44 26",
+        "phone_source_ids": ["src-021"],
+        "image_file": "_research/assets/storefront-night.jpg",
+        "image_source_ids": ["src-602"]
+      },
+      "footer_cta": {
+        "headline": "TARZINIZ KONUŞULACAK",
+        "body": "Bu hafta gelin, deneyin, beğendiğinizi alın.",
+        "primary_cta": { "label": "Yol Tarifi Al", "href_source_id": "src-024" },
+        "secondary_cta": { "label": "0549 352 44 26", "href": "tel:+905493524426" },
+        "source_ids": ["src-010", "src-020", "src-021"]
+      }
+    },
+    "hakkimizda": {
+      "hero": {
+        "eyebrow": { "value": "HAKKIMIZDA", "source_ids": [] },
+        "h1": { "value": "10 Yıldır Aynı Vitrinde", "source_ids": ["src-050"] },
+        "subheadline": { "value": "Maltepe Mimar Sinan Caddesi'nde, binlerce kadına stilini buldurmuş bir butik.", "source_ids": ["src-020", "src-051"] },
+        "image_file": "_research/assets/storefront-day.jpg",
+        "image_source_ids": ["src-601"]
+      },
+      "story_section": {
+        "heading": "Margot'nun Hikayesi",
+        "paragraphs": [
+          {
+            "value": "Margot Butik, Maltepe Mimar Sinan Caddesi'nde bir kadın giyim mağazasıdır. Mağazamızda kıyafet ve aksesuarları görerek, dokunarak ve deneyerek seçersiniz — evden satış yapmıyoruz, adresimiz belli.",
+            "source_ids": ["src-020", "src-004", "src-052", "src-060"]
+          },
+          {
+            "value": "10. yılımızı kutluyoruz. Bu süre boyunca binlerce kadın müşteri Margot'dan giyindi; Google Maps puanımız 5.0 / 5, Trendyol mağaza puanımız 9.6 / 10.",
+            "source_ids": ["src-050", "src-051", "src-040", "src-042"]
+          },
+          {
+            "value": "Tarzımız net: TARZINIZ KONUŞULACAK. Şık ceketten gece elbisesine, günlük tunikten zarif takıma kadar küratörlüğünü yaptığımız parçalar mağazada sizi bekliyor.",
+            "source_ids": ["src-010", "src-200", "src-202", "src-201", "src-204"]
+          }
+        ]
+      },
+      "numbers_grid": {
+        "heading": "Rakamlarla Margot",
+        "items": [
+          { "metric": "10. YIL", "label": "Aynı butik, aynı adres", "source_ids": ["src-050"] },
+          { "metric": "1000+", "label": "Memnun müşteri", "source_ids": ["src-051"] },
+          { "metric": "5.0 / 5", "label": "Google Maps puanı", "source_ids": ["src-040"] },
+          { "metric": "9.6 / 10", "label": "Trendyol mağaza puanı", "source_ids": ["src-042"] },
+          { "metric": "1.126", "label": "Instagram takipçi", "source_ids": ["src-044"] },
+          { "metric": "215", "label": "Instagram gönderi", "source_ids": ["src-045"] }
+        ]
+      },
+      "what_we_offer": {
+        "heading": "Mağazada Neler Var?",
+        "categories": [
+          { "label": "Ceket & Trenç", "source_ids": ["src-200"] },
+          { "label": "Gece & davet elbiseleri", "source_ids": ["src-202"] },
+          { "label": "Günlük tunik & bluz", "source_ids": ["src-201"] },
+          { "label": "İkili takım & yazlık takım", "source_ids": ["src-204"] },
+          { "label": "Pantolon", "source_ids": ["src-203"] },
+          { "label": "Hediyelik & bebek", "source_ids": ["src-206"] },
+          { "label": "Aksesuar & el örgüsü düğme", "source_ids": ["src-205"] }
+        ],
+        "materials_note": {
+          "value": "Kumaş seçimimiz: %100 doğal keten, pamuk-viskon karışımı, saten, suni deri.",
+          "source_ids": ["src-300", "src-301", "src-302", "src-303"]
+        },
+        "size_note": {
+          "value": "Bedenler S–XXL aralığında; standart 40–52 uyumlu modellerimiz de var.",
+          "source_ids": ["src-400", "src-402", "src-403"]
+        }
+      },
+      "service_section": {
+        "heading": "Nasıl Hizmet Veriyoruz?",
+        "items": [
+          { "label": "Mağazada alışveriş — görüp deneyerek alın", "source_ids": ["src-060"] },
+          { "label": "Mağazadan teslim — online sipariş ettiğinizde gelip alabilirsiniz", "source_ids": ["src-061"] },
+          { "label": "Mağazada hizmet — ölçü, deneme, kombinleme", "source_ids": ["src-062"] },
+          { "label": "Hızlı ziyaret rahatlığı — Maltepe Mimar Sinan Caddesi merkezi konum", "source_ids": ["src-063", "src-020"] }
+        ]
+      },
+      "payment_section": {
+        "heading": "Ödeme Seçenekleri",
+        "items": [
+          { "label": "Mağazada: Kredi kartı + banka kartı", "source_ids": ["src-064"] },
+          { "label": "Online: EFT veya Kapıda Ödeme (50 TL)", "source_ids": ["src-065"] }
+        ]
+      },
+      "cta": {
+        "headline": "Mağazada Görüşelim",
+        "body": "Vitrini görmek için bir kahve molası — Maltepe'desiniz, geçin.",
+        "cta_label": "Yol Tarifi",
+        "cta_href_source_id": "src-024",
+        "source_ids": ["src-020"]
+      }
+    },
+    "urunler": {
+      "hero": {
+        "eyebrow": { "value": "ÜRÜNLER", "source_ids": [] },
+        "h1": { "value": "Mağazadan Bir Seçki", "source_ids": [] },
+        "subheadline": { "value": "Trendyol mağazamızdan 24 ürün — fiyat etiketleri ve görseller olduğu gibi. Mağazaya gelince çok daha fazlası vitrinde.", "source_ids": ["src-042"] }
+      },
+      "filters": {
+        "heading": "Kategori Seç",
+        "options": [
+          { "label": "Tümü", "key": "all" },
+          { "label": "Ceket & Trenç", "key": "ceket", "source_ids": ["src-200"] },
+          { "label": "Elbise", "key": "elbise", "source_ids": ["src-202"] },
+          { "label": "Tunik & Bluz", "key": "tunik", "source_ids": ["src-201"] },
+          { "label": "Takım", "key": "takim", "source_ids": ["src-204"] },
+          { "label": "Pantolon", "key": "pantolon", "source_ids": ["src-203"] },
+          { "label": "Hediyelik", "key": "hediyelik", "source_ids": ["src-206"] },
+          { "label": "Aksesuar", "key": "aksesuar", "source_ids": ["src-205"] }
+        ]
+      },
+      "products_source": "Use _research/trendyol-products.json — render every product as a card with: image, title, price (TRY), 'Trendyol'da Görüntüle' button linking to original product URL.",
+      "products_count": 24,
+      "products_source_ids_range": ["src-100", "src-123"],
+      "category_assignment": {
+        "ceket": [1, 2, 11, 13],
+        "elbise": [6, 22, 23],
+        "tunik": [5, 17],
+        "takim": [19, 24],
+        "pantolon": [16],
+        "hediyelik": [3, 7, 8, 10, 14, 15, 20],
+        "aksesuar": [4, 9, 12, 18, 21]
+      },
+      "instagram_section": {
+        "heading": "Instagram'dan Yeni Gelenler",
+        "subheadline": "@margotbutik — günlük yeni parçalar.",
+        "image_files_source_ids": ["src-605"],
+        "shown_post_ids": ["DX51mELomgb", "DX00iZaNUWk", "DXyKF-bInNv", "DXvbUVeIspJ", "DXs7G0qiDtN", "DXqY1iziNpE", "DXn6EQXDbvg"],
+        "exclude_post_ids_with_reason": {
+          "DXWWJuiDVfo": "User directive — Italy reference",
+          "DXlY34uDXDB": "User directive — Italy reference",
+          "DX2UGm7t2iF": "Personal travel content (Albania) — not product",
+          "DXq0WoljWu2": "Personal travel content (Albania) — not product",
+          "DXmFELTDajb": "Personal travel content (Albania) — not product"
+        },
+        "instagram_link_source_id": "src-002"
+      },
+      "trendyol_promo": {
+        "heading": "Online Almak İster misiniz?",
+        "body": "Trendyol mağazamızdan da satın alabilirsiniz — 9.6/10 puanla, hızlı teslimat ve kargo bedava seçenekleriyle.",
+        "cta_label": "Trendyol Mağazasına Git",
+        "cta_href_source_id": "src-042",
+        "source_ids": ["src-042", "src-043"]
+      }
+    },
+    "iletisim": {
+      "hero": {
+        "eyebrow": { "value": "İLETİŞİM", "source_ids": [] },
+        "h1": { "value": "Maltepe'deyiz", "source_ids": ["src-020"] },
+        "subheadline": { "value": "Mimar Sinan Caddesi'nde sizi bekliyoruz. Yol tarifi, telefon, çalışma saatleri — hepsi aşağıda.", "source_ids": ["src-020"] }
+      },
+      "contact_block": {
+        "address_label": "Adres",
+        "address_value": "Feyzullah, Mimar Sinan Cd. No: 10/B, 34843 Maltepe / İstanbul",
+        "address_source_ids": ["src-020"],
+        "phone_label": "Telefon",
+        "phone_value": "0549 352 44 26",
+        "phone_source_ids": ["src-021"],
+        "whatsapp_label": "WhatsApp",
+        "whatsapp_value": "+90 549 352 44 26",
+        "email_label": null,
+        "email_value": null,
+        "email_excluded_reason": "No verified email in any source. Iron rule: do not invent."
+      },
+      "hours_table": {
+        "heading": "Çalışma Saatleri",
+        "rows": [
+          { "day": "Pazartesi", "hours": "09:00 – 20:00", "source_ids": ["src-030"] },
+          { "day": "Salı", "hours": "09:00 – 20:00", "source_ids": ["src-031"] },
+          { "day": "Çarşamba", "hours": "09:00 – 20:00", "source_ids": ["src-032"] },
+          { "day": "Perşembe", "hours": "09:00 – 20:00", "source_ids": ["src-033"] },
+          { "day": "Cuma", "hours": "09:00 – 20:00", "source_ids": ["src-034"] },
+          { "day": "Cumartesi", "hours": "09:00 – 20:00", "source_ids": ["src-035"] },
+          { "day": "Pazar", "hours": "Kapalı", "source_ids": ["src-036"] }
+        ]
+      },
+      "map_embed": {
+        "heading": "Yol Tarifi",
+        "iframe_src_source_id": "src-024",
+        "fallback_link_label": "Google Maps'te Aç",
+        "fallback_link_source_id": "src-024",
+        "plus_code_display": { "value": "Plus Code: W4FH+WH Maltepe", "source_ids": ["src-022"] }
+      },
+      "social_links": [
+        { "platform": "Instagram", "label": "@margotbutik", "href_source_id": "src-002" },
+        { "platform": "Trendyol", "label": "M A R G O T mağaza", "href_source_id": "src-042" }
+      ],
+      "in_store_summary": {
+        "heading": "Mağazada Sizi Neler Bekliyor?",
+        "items": [
+          { "label": "Görüp deneyerek alışveriş", "source_ids": ["src-060"] },
+          { "label": "Mağazadan teslim", "source_ids": ["src-061"] },
+          { "label": "Hızlı ziyaret kolaylığı", "source_ids": ["src-063"] },
+          { "label": "Kredi & banka kartı", "source_ids": ["src-064"] }
+        ]
+      }
+    }
+  },
+  "what_was_dropped_and_why": [
+    { "section": "Customer testimonials with quoted text", "reason": "GMaps reviews are 5★ ratings without text; iron rule prohibits fabricated quotes." },
+    { "section": "Italy / Made in Italy / Milan / Italian flag content", "reason": "User directive 2026-05-04: 'DUR DUR MADE IN ITALY ITALY ONLARI KULLANMA'." },
+    { "section": "Lookbook image (lookbook-tagline.jpg)", "reason": "Image contains Italian flag — banned. Tagline text remains in use." },
+    { "section": "Albania travel reels (DX2UGm7t2iF, DXq0WoljWu2, DXmFELTDajb)", "reason": "Personal travel content; not product-relevant. Owner's Albanian heritage not yet confirmed as a desired branding angle by user — kept off site pending direction." },
+    { "section": "Email contact field", "reason": "No email in any verified source." },
+    { "section": "Founding-year-as-date claim (e.g., 'Since 2016')", "reason": "Bio says '10. YIL' (10th year) but no exact year. We use '10. yıl' as-is, not derived dates." }
+  ]
+}

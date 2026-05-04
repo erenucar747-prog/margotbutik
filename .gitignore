@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Playwright MCP scratch
+.playwright-mcp/
+
+# Research intermediate artifacts (kept locally for audit, not pushed)
+_research/_screenshots/
+_research/assets/
+_research/*-raw.txt
+_research/*-raw.json
+_research/*-base64.json
+_research/*-with-images.json
+_research/instagram-posts-discovered.json
+_research/instagram-posts-images.json
+_research/console-errors.log
+_research/gmaps-image-urls.json
+_research/margotbutik-com-snapshot.md

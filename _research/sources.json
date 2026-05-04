@@ -1,0 +1,145 @@
+{
+  "_meta": {
+    "version": 1,
+    "compiled_date": "2026-05-04",
+    "compiler_directive": "Every text fragment that appears on the final website MUST trace back to one of the source_ids below. No fact without a source.",
+    "forbidden_phrases_user_directive": {
+      "directive_date": "2026-05-04",
+      "user_message_verbatim": "DUR DUR MADE IN ITALY ITALY ONLARI KULLANMA",
+      "banned": [
+        "Made in Italy",
+        "MADE IN ITALY",
+        "İtalya",
+        "Italy",
+        "Italia",
+        "Milan",
+        "Milan'dan",
+        "🇮🇹"
+      ]
+    }
+  },
+  "sources": [
+    { "id": "src-001", "category": "identity", "fact": "Margot Butik", "source": "gmaps", "evidence": "_research/gmaps.json#name + _research/_screenshots/gmaps-found.png" },
+    { "id": "src-002", "category": "identity", "fact": "Margot (Instagram display name)", "source": "instagram", "evidence": "user-supplied screenshot 2026-05-04 21:13 + _research/instagram-posts.json" },
+    { "id": "src-003", "category": "identity", "fact": "Giyim (Marka)", "source": "instagram", "evidence": "user-supplied screenshot — Instagram category label" },
+    { "id": "src-004", "category": "identity", "fact": "Women's clothing store (kadın giyim mağazası)", "source": "gmaps", "evidence": "_research/gmaps.json#category" },
+
+    { "id": "src-010", "category": "tagline", "fact": "TARZINIZ KONUŞULACAK", "source": "gmaps_lookbook_image", "evidence": "_research/assets/lookbook-tagline.jpg (text usable, image NOT to be used per user directive)" },
+
+    { "id": "src-020", "category": "contact", "fact": "Feyzullah, Mimar Sinan Cd. No: 10/B, 34843 Maltepe/İstanbul", "source": "gmaps", "evidence": "_research/gmaps.json#address + _research/_screenshots/gmaps-found.png" },
+    { "id": "src-021", "category": "contact", "fact": "0549 352 44 26", "source": "gmaps", "evidence": "_research/gmaps.json#phone + _research/_screenshots/gmaps-found.png" },
+    { "id": "src-022", "category": "contact", "fact": "Plus code: W4FH+WH Maltepe, İstanbul", "source": "gmaps", "evidence": "_research/gmaps.json#plus_code" },
+    { "id": "src-023", "category": "contact", "fact": "Coordinates 40.9248177, 29.1289363", "source": "gmaps", "evidence": "_research/gmaps.json#coordinates" },
+    { "id": "src-024", "category": "contact", "fact": "Google Maps place URL", "source": "gmaps", "evidence": "_research/gmaps.json#place_url" },
+
+    { "id": "src-030", "category": "hours", "fact": "Pazartesi 09:00–20:00", "source": "gmaps", "evidence": "_research/gmaps.json#hours" },
+    { "id": "src-031", "category": "hours", "fact": "Salı 09:00–20:00", "source": "gmaps", "evidence": "_research/gmaps.json#hours" },
+    { "id": "src-032", "category": "hours", "fact": "Çarşamba 09:00–20:00", "source": "gmaps", "evidence": "_research/gmaps.json#hours" },
+    { "id": "src-033", "category": "hours", "fact": "Perşembe 09:00–20:00", "source": "gmaps", "evidence": "_research/gmaps.json#hours" },
+    { "id": "src-034", "category": "hours", "fact": "Cuma 09:00–20:00", "source": "gmaps", "evidence": "_research/gmaps.json#hours" },
+    { "id": "src-035", "category": "hours", "fact": "Cumartesi 09:00–20:00", "source": "gmaps", "evidence": "_research/gmaps.json#hours" },
+    { "id": "src-036", "category": "hours", "fact": "Pazar Kapalı", "source": "gmaps", "evidence": "_research/gmaps.json#hours" },
+
+    { "id": "src-040", "category": "rating", "fact": "Google Maps puanı: 5.0 / 5 (2 değerlendirme)", "source": "gmaps", "evidence": "_research/gmaps.json#rating + review_count + _research/gmaps-reviews-raw.txt" },
+    { "id": "src-041", "category": "rating", "fact": "GMaps yorum metni mevcut DEĞİL (her iki değerlendirme yıldız-only)", "source": "gmaps", "evidence": "_research/gmaps-reviews-raw.txt — both reviewers Beliz and A.Ü. left 5★ with empty text. Iron rule: cannot fabricate testimonial quotes; only show aggregate rating badge." },
+    { "id": "src-042", "category": "rating", "fact": "Trendyol mağaza puanı: 9.6 / 10", "source": "trendyol", "evidence": "_research/_screenshots/trendyol-store-overview.png + _research/trendyol-products.json#store_score" },
+    { "id": "src-043", "category": "rating", "fact": "Trendyol mağaza takipçi: 433", "source": "trendyol", "evidence": "_research/_screenshots/trendyol-store-overview.png" },
+    { "id": "src-044", "category": "rating", "fact": "Instagram takipçi: 1.126", "source": "instagram", "evidence": "user-supplied screenshot + scraped header" },
+    { "id": "src-045", "category": "rating", "fact": "Instagram gönderi: 215", "source": "instagram", "evidence": "user-supplied screenshot + scraped header" },
+
+    { "id": "src-050", "category": "credentials", "fact": "10. Yıl (10 yıllık işletme)", "source": "instagram_bio", "evidence": "Verbatim from Instagram bio: '💥10.YIL💥' — user screenshot + scraped header" },
+    { "id": "src-051", "category": "credentials", "fact": "1000'lerce Memnun Müşteri", "source": "instagram_bio", "evidence": "Verbatim from Instagram bio: '💥1000\\'lerce Memnun Müşteri💥' — user screenshot + scraped header" },
+    { "id": "src-052", "category": "credentials", "fact": "Evden Satmıyoruz — Adresimiz Belli, Mağazadan Güvenle Alışveriş", "source": "instagram_bio", "evidence": "Verbatim from Instagram bio: '✨Evden Satmıyoruz☺️ ✨Adresimiz Belli, Mağazadan Güvenle Alışveriş Yapıyorsunuz✨' — user screenshot" },
+
+    { "id": "src-060", "category": "service", "fact": "Mağazada alışveriş (in-store shopping)", "source": "gmaps_about", "evidence": "_research/gmaps.json#service_options" },
+    { "id": "src-061", "category": "service", "fact": "Mağazadan teslim (in-store pick-up)", "source": "gmaps_about", "evidence": "_research/gmaps.json#service_options" },
+    { "id": "src-062", "category": "service", "fact": "Mağazada hizmet (on-site services)", "source": "gmaps_about", "evidence": "_research/gmaps.json#service_options" },
+    { "id": "src-063", "category": "service", "fact": "Hızlı ziyaret uygun (quick visit)", "source": "gmaps_about", "evidence": "_research/gmaps.json#planning" },
+    { "id": "src-064", "category": "payment", "fact": "Mağazada: Kredi kartı + Banka kartı kabul", "source": "gmaps_about", "evidence": "_research/gmaps.json#payments" },
+    { "id": "src-065", "category": "payment", "fact": "Online: EFT veya Kapıda Ödeme (50 TL)", "source": "instagram_bio_via_google", "evidence": "Google search snippet: 'ÖDEME SEÇENEKLERİ EFT yada KAPIDA ÖDEME (50 TL)' — _research/_screenshots/ + scraped header" },
+
+    { "id": "src-100", "category": "product", "fact": "MARGOT Kadın Cepli Yandan Düğmeli Kot Trenç Kotu Mavi — 1.000 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[0]" },
+    { "id": "src-101", "category": "product", "fact": "Kadın Ceket Tarz Şık Davet Taşlı — 1.999 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[1]" },
+    { "id": "src-102", "category": "product", "fact": "Hediyelik Sevimli Ponponlu Defter — 819 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[2]" },
+    { "id": "src-103", "category": "product", "fact": "Gömlek Düğme El Örgüsü Çiçek Motifi 1 Adet — 100 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[3]" },
+    { "id": "src-104", "category": "product", "fact": "Kadın Büyük Beden Tunik Şık Bluz Çiçekli — 950 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[4]" },
+    { "id": "src-105", "category": "product", "fact": "MARGOT Drapeli Sıfır Kol Şık Elbise Özel Davet — 1.100 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[5]" },
+    { "id": "src-106", "category": "product", "fact": "Montessori Eğitici Ahşap Duyu Panosu — 2.200 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[6]" },
+    { "id": "src-107", "category": "product", "fact": "Hastane Odası Süsleme Hoş Geldin Bebeğim — 760 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[7]" },
+    { "id": "src-108", "category": "product", "fact": "El Örgüsü Çiçek Motifi Gömlek Düğmesi 2'li — 150 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[8]" },
+    { "id": "src-109", "category": "product", "fact": "Ahşap Duyusal Keşif Panoları 4 Adet — 2.000 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[9]" },
+    { "id": "src-110", "category": "product", "fact": "Kadın Beyaz Ceket Yakası Taşlı Davet — 1.999 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[10]" },
+    { "id": "src-111", "category": "product", "fact": "Gömlek Düğmesi El Örgüsü 6'lı — 470 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[11]" },
+    { "id": "src-112", "category": "product", "fact": "Kadın Ceket Şık Zarif Tarz — 1.999 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[12]" },
+    { "id": "src-113", "category": "product", "fact": "Hastane Odası Süsleme Hoş Geldin Bebeğim 2'li — 760 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[13]" },
+    { "id": "src-114", "category": "product", "fact": "Sağlıklı Tabak Çocuk Beslenme Eğitici — 449 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[14]" },
+    { "id": "src-115", "category": "product", "fact": "MARGOT Fuşya Saten Çizgili Kadın Pantolon — 1.400 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[15]" },
+    { "id": "src-116", "category": "product", "fact": "Degaje Bluz Kadın Şık Davet Ofis — 800 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[16]" },
+    { "id": "src-117", "category": "product", "fact": "Gömlek Düğmesi El Örgüsü 1 Adet — 100 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[17]" },
+    { "id": "src-118", "category": "product", "fact": "MARGOT İkili Takım Standart Beden 40-52 — 2.000 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[18]" },
+    { "id": "src-119", "category": "product", "fact": "Bebek Mevlüt ve Doğum Hediyelik Sticker — 299 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[19]" },
+    { "id": "src-120", "category": "product", "fact": "Gömlek Düğmesi El Örgüsü 1 Adet (3'lü liste) — 100 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[20]" },
+    { "id": "src-121", "category": "product", "fact": "MARGOT Yılan Derisi Desenli Şık Elbise Gece Mini — 2.532 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[21]" },
+    { "id": "src-122", "category": "product", "fact": "MARGOT Suni Deri Gri Beyaz Düğmeli Kadın Elbise — 1.000 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[22]" },
+    { "id": "src-123", "category": "product", "fact": "MARGOT Kadın Yazlık Viskon Kumaş Takım 2'li Set — 2.000 TL", "source": "trendyol", "evidence": "_research/trendyol-products.json#products[23]" },
+
+    { "id": "src-200", "category": "category", "fact": "Ceket / Trenç", "source": "trendyol+instagram", "evidence": "Trendyol products idx 1,2,11,13 + Instagram post DX51mELomgb caption '✨ Ceket ✨'" },
+    { "id": "src-201", "category": "category", "fact": "Tunik / Bluz", "source": "trendyol+instagram", "evidence": "Trendyol products idx 5,17 + Instagram post DX00iZaNUWk '✨ Tunikler ✨'" },
+    { "id": "src-202", "category": "category", "fact": "Elbise (gece, davet, günlük)", "source": "trendyol+instagram", "evidence": "Trendyol products idx 6,22,23 + Instagram posts DXyKF-bInNv, DXvbUVeIspJ, DXs7G0qiDtN, DXqY1iziNpE all '✨ Elbise ✨'" },
+    { "id": "src-203", "category": "category", "fact": "Pantolon", "source": "trendyol", "evidence": "Trendyol products idx 16" },
+    { "id": "src-204", "category": "category", "fact": "Takım (ikili / yazlık viskon / keten)", "source": "trendyol+instagram", "evidence": "Trendyol products idx 19,24 + Instagram post DXn6EQXDbvg '✨ Kapüşonlu Keten Takım ✨ Cardigan ve Pantolon'" },
+    { "id": "src-205", "category": "category", "fact": "Aksesuar / Düğme / Süsleme", "source": "trendyol", "evidence": "Trendyol products idx 4,9,12,18,21" },
+    { "id": "src-206", "category": "category", "fact": "Hediyelik / Bebek / Eğitici", "source": "trendyol", "evidence": "Trendyol products idx 3,7,8,10,14,15,20" },
+    { "id": "src-207", "category": "category", "fact": "Çanta", "source": "instagram", "evidence": "Instagram posts use #çanta hashtag and bag mention; 'çanta' in bio per Google snippet 'Kaliteli, Uygun Giyim ve Çanta Satıyoruz'. Note: no çanta product on Trendyol store currently." },
+
+    { "id": "src-300", "category": "material", "fact": "%100 Doğal Keten", "source": "instagram", "evidence": "Instagram post DXn6EQXDbvg caption: '✨ %100 Doğal Keten' (kapüşonlu takım)" },
+    { "id": "src-301", "category": "material", "fact": "Pamuk Viskon", "source": "instagram", "evidence": "Instagram post DXqY1iziNpE caption: '✨Güpürlü Elbise ✨Pamuk Viskon ✨ 38/40 beden'" },
+    { "id": "src-302", "category": "material", "fact": "Saten", "source": "trendyol", "evidence": "Trendyol product idx 16 'Fuşya Saten Çizgili Pantolon'" },
+    { "id": "src-303", "category": "material", "fact": "Suni Deri", "source": "trendyol", "evidence": "Trendyol product idx 23 'Suni Deri Gri Beyaz Düğmeli Elbise'" },
+
+    { "id": "src-400", "category": "size", "fact": "S / M / L / XL / XXL (kapüşonlu keten takım)", "source": "instagram", "evidence": "Instagram post DXn6EQXDbvg caption: '✨ S/M/L/XL/XXL'" },
+    { "id": "src-401", "category": "size", "fact": "38 / 40 (güpürlü elbise)", "source": "instagram", "evidence": "Instagram post DXqY1iziNpE caption: '✨ 38/40 beden'" },
+    { "id": "src-402", "category": "size", "fact": "Standart beden 40–52 uyumlu (ikili takım)", "source": "trendyol", "evidence": "Trendyol product idx 19 'Standart Beden-40-52 Beden Uyumlu'" },
+    { "id": "src-403", "category": "size", "fact": "Büyük beden seçenekleri", "source": "trendyol", "evidence": "Trendyol kadın filtreleri 'Büyük Beden T-shirt', 'Büyük Beden Elbise' kategorileri + product idx 5 başlığı 'KADIN BUYUK BEDEN TUNİK'" },
+
+    { "id": "src-500", "category": "communication", "fact": "Fiyat / gönderi / soru için DM yazın", "source": "instagram", "evidence": "Tüm post caption'larda tekrarlanan: 'Fiyat, gönderi vs. tüm sorularınız için lütfen bize yazın!'" },
+    { "id": "src-501", "category": "communication", "fact": "365 Gün İndirim — Ne alırsan 200-300-400 TL kampanyası (geçmiş)", "source": "google_snippet", "evidence": "Google search snippet: '💥 365 GÜN İNDİRİM 💥 ✨Ne Alırsan 200-300-400 TL✨'" },
+    { "id": "src-502", "category": "communication", "fact": "Trendyol mağaza kuponu: 20 TL, alt limit 500 TL, son: 01.06.2026", "source": "trendyol", "evidence": "_research/_screenshots/trendyol-store-overview.png — Kuponlar bölümü" },
+    { "id": "src-503", "category": "communication", "fact": "Trendyol kampanya: 'Sepette 50 TL İndirim'", "source": "trendyol", "evidence": "_research/_screenshots/trendyol-store-overview.png — Kampanyalar bölümü" },
+
+    { "id": "src-600", "category": "asset", "fact": "Resmi logo (lacivert zemin + krem istiridye + MARGOT wordmark)", "source": "gmaps", "evidence": "_research/assets/logo-mark.jpg (1600×1600 yüksek çözünürlük)" },
+    { "id": "src-601", "category": "asset", "fact": "Mağaza vitrin gündüz fotoğrafı", "source": "gmaps", "evidence": "_research/assets/storefront-day.jpg" },
+    { "id": "src-602", "category": "asset", "fact": "Mağaza vitrin gece fotoğrafı", "source": "gmaps", "evidence": "_research/assets/storefront-night.jpg" },
+    { "id": "src-603", "category": "asset", "fact": "Vitrin manken — sarı + desenli + pampas otu kompozisyon", "source": "gmaps", "evidence": "_research/assets/window-display.jpg" },
+    { "id": "src-604", "category": "asset", "fact": "24 Trendyol ürün görseli", "source": "trendyol", "evidence": "_research/assets/product-01..24-*.jpg (1200px)" },
+    { "id": "src-605", "category": "asset", "fact": "10 Instagram post görseli (Italy hariç)", "source": "instagram", "evidence": "_research/assets/instagram-DX*.jpg (10 dosya, DXWWJuiDVfo + DXlY34uDXDB hariç)" },
+
+    { "id": "src-700", "category": "brand_visual", "fact": "Marka birincil rengi: Lacivert (~#0c1d3f)", "source": "gmaps_logo+lookbook", "evidence": "_research/assets/logo-mark.jpg arka plan" },
+    { "id": "src-701", "category": "brand_visual", "fact": "Marka ikincil rengi: Krem / Off-white (~#f5ebd6)", "source": "gmaps_logo", "evidence": "_research/assets/logo-mark.jpg shell + wordmark" },
+    { "id": "src-702", "category": "brand_visual", "fact": "Logo öğesi: Stilize istiridye (line-art)", "source": "gmaps_logo", "evidence": "_research/assets/logo-mark.jpg" },
+    { "id": "src-703", "category": "brand_visual", "fact": "Wordmark: MARGOT — light sans-serif, geniş letter-spacing", "source": "gmaps_logo", "evidence": "_research/assets/logo-mark.jpg" },
+
+    { "id": "src-900", "category": "neighborhood", "fact": "Maltepe / İçerenköy / Ataşehir bölgesi (semt referansları)", "source": "instagram", "evidence": "Hashtag tekrarı: #atasehir #içerenköy. GMaps adresi resmi olarak Maltepe ama hashtag'lerle çevredeki Anadolu Yakası semtlerinde de görünürlük talep ediliyor." }
+  ],
+  "stats": {
+    "total_facts": 70,
+    "by_category": {
+      "identity": 4,
+      "tagline": 1,
+      "contact": 5,
+      "hours": 7,
+      "rating": 6,
+      "credentials": 3,
+      "service": 4,
+      "payment": 2,
+      "product": 24,
+      "category": 8,
+      "material": 4,
+      "size": 4,
+      "communication": 4,
+      "asset": 6,
+      "brand_visual": 4,
+      "neighborhood": 1
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "status": "OK",
+  "scrape_date": "2026-05-04",
+  "place_id": "0x14cac768e7fb6f93:0x463f1d34435adb24",
+  "place_url": "https://www.google.com/maps/place/Margot+Butik/@40.9248177,29.1289363,17z/data=!4m6!3m5!1s0x14cac768e7fb6f93:0x463f1d34435adb24!8m2!3d40.9248177!4d29.1289363!16s%2Fg%2F11pdyjhtps",
+  "name": "Margot Butik",
+  "category": "Women's clothing store",
+  "address": "Feyzullah, Mimar Sinan Cd. No: 10/B, 34843 Maltepe/İstanbul",
+  "address_locality": "Maltepe, İstanbul",
+  "phone": "0549 352 44 26",
+  "website": "margotbutik.com",
+  "website_status": "OFFLINE_2026-05-04 (Ideasoft hosted, returning service-out page)",
+  "plus_code": "W4FH+WH Maltepe, İstanbul",
+  "coordinates": { "lat": 40.9248177, "lng": 29.1289363 },
+  "rating": 5.0,
+  "review_count": 2,
+  "hours": {
+    "Monday":    "09:00–20:00",
+    "Tuesday":   "09:00–20:00",
+    "Wednesday": "09:00–20:00",
+    "Thursday":  "09:00–20:00",
+    "Friday":    "09:00–20:00",
+    "Saturday":  "09:00–20:00",
+    "Sunday":    "Kapalı"
+  },
+  "service_options": [
+    "In-store shopping",
+    "In-store pick-up",
+    "On-site services"
+  ],
+  "offerings": [
+    "Women's clothing"
+  ],
+  "planning": [
+    "Quick visit"
+  ],
+  "payments": [
+    "Credit cards",
+    "Debit cards"
+  ],
+  "reviews": [
+    {
+      "author": "Beliz",
+      "author_meta": "Local Guide · 27 reviews · 25 photos",
+      "rating": 5,
+      "date_relative": "a year ago",
+      "text": ""
+    },
+    {
+      "author": "A. Ü.",
+      "author_meta": "Local Guide · 14 reviews · 3 photos",
+      "rating": 5,
+      "date_relative": "2 years ago",
+      "text": ""
+    }
+  ],
+  "reviews_note": "Both reviews are 5-star ratings with NO written text. Iron rule: cannot construct a testimonials section without verbatim quotes. Show only the aggregate rating badge.",
+  "photo_files": [
+    {
+      "file": "_research/assets/storefront-day.jpg",
+      "description": "Daytime storefront — MARGOT BUTİK signage, glass display, blue carpet entrance, mannequins inside",
+      "size_bytes": 529729
+    },
+    {
+      "file": "_research/assets/storefront-night.jpg",
+      "description": "Nighttime storefront with illuminated 'MARGOT BUTİK' sign and lit window mannequins",
+      "size_bytes": 286059
+    },
+    {
+      "file": "_research/assets/window-display.jpg",
+      "description": "Window display: yellow + patterned cardigan + pampas grass, full clothing rack with cardigans + jackets",
+      "size_bytes": 1083248
+    },
+    {
+      "file": "_research/assets/lookbook-tagline.jpg",
+      "description": "Brand lookbook page — gold/cream shell logo, blue MARGOT wordmark, gray ribbed cardigan model, ITALIAN flag, TAGLINE 'TARZINIZ KONUŞULACAK'",
+      "size_bytes": 101407,
+      "DO_NOT_USE_ON_SITE": true,
+      "exclusion_reason": "User directive 2026-05-04: image contains Italian flag. Use the tagline text 'TARZINIZ KONUŞULACAK' but not this asset on the site.",
+      "extracted_text_usable": "TARZINIZ KONUŞULACAK"
+    },
+    {
+      "file": "_research/assets/logo-mark.jpg",
+      "description": "Pure brand logo — navy blue background, cream shell mark, MARGOT wordmark in light sans-serif (THIS IS THE OFFICIAL LOGO)",
+      "size_bytes": 159147
+    }
+  ],
+  "brand_identity_extracted_from_photos": {
+    "primary_color": "Navy blue (~#0c1d3f)",
+    "secondary_color": "Cream/off-white (~#f5ebd6)",
+    "accent_color": "Light blue (~#7bb6d6) — used for MARGOT text in marketing piece",
+    "logo": "Stylized scallop shell line-art icon",
+    "wordmark": "MARGOT in light sans-serif, generously letter-spaced",
+    "tagline_verbatim": "TARZINIZ KONUŞULACAK",
+    "italian_flag_motif": "PRESENT_IN_LOOKBOOK_BUT_BANNED_BY_USER",
+    "user_directive_2026-05-04": "Italy/İtalya/Made in Italy/Milan references and Italian flag emoji are NOT to be used on the website. Tagline 'TARZINIZ KONUŞULACAK' remains usable.",
+    "product_categories_visible_in_photos": [
+      "Cardigans (knit, various colors)",
+      "Blouses (silk-look, patterned)",
+      "Dresses (red satin slip dress, blue dress)",
+      "Suits (black, structured)",
+      "Trousers (yellow drape pants)",
+      "Tops (printed, yellow + gray + blue)",
+      "Bags (pink woven handbag visible)"
+    ]
+  },
+  "updates_from_business": {
+    "post_count": 1,
+    "post_date": "a year ago",
+    "post_text_visible": false,
+    "note": "There is 1 owner-posted update on the GMaps profile from a year ago, but text was not extracted. Could expand later by clicking the post."
+  }
+}

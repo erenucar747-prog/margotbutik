@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>document.documentElement.classList.add("js")</script>
+    <title>Ürünler — Margot Butik · 24 Ürün</title>
+    <meta
+      name="description"
+      content="Margot Butik Trendyol mağazasından 24 ürün — ceket, elbise, tunik, takım, pantolon, hediyelik. Fiyatlar olduğu gibi."
+    />
+    <meta name="theme-color" content="#FAF7F0" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,200..900,0..100;1,9..144,200..900,0..100&family=Instrument+Sans:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Ana içeriğe atla</a>
+
+    <header class="nav" role="banner">
+      <div class="nav__inner">
+        <a class="nav__brand" href="/" aria-label="Margot Butik anasayfa">
+          <span class="nav__brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 220 220" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M110 168 Q40 130 40 78 Q40 50 64 38 Q86 28 110 60 Q134 28 156 38 Q180 50 180 78 Q180 130 110 168 Z" />
+              <path d="M110 168 Q92 132 76 92 Q66 66 64 38" />
+              <path d="M110 168 V60" />
+              <path d="M110 168 Q128 132 144 92 Q154 66 156 38" />
+            </svg>
+          </span>
+          <span class="nav__brand-text">Margot Butik</span>
+        </a>
+        <ul class="nav__menu" role="list">
+          <li><a class="nav__link" href="/">Ana Sayfa</a></li>
+          <li><a class="nav__link" href="/hakkimizda.html">Hakkımızda</a></li>
+          <li><a class="nav__link" href="/urunler.html" aria-current="page">Ürünler</a></li>
+          <li><a class="nav__link" href="/iletisim.html">İletişim</a></li>
+        </ul>
+        <a class="btn btn--ghost nav__cta" href="tel:+905493524426">0549 352 44 26</a>
+        <button class="nav__burger" type="button" aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="mobile-overlay">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="nav__overlay" id="mobile-overlay" role="dialog" aria-label="Mobil menü">
+      <ul class="nav__overlay-list" role="list">
+        <li><a class="nav__overlay-link" href="/">Ana Sayfa</a></li>
+        <li><a class="nav__overlay-link" href="/hakkimizda.html">Hakkımızda</a></li>
+        <li><a class="nav__overlay-link" href="/urunler.html">Ürünler</a></li>
+        <li><a class="nav__overlay-link" href="/iletisim.html">İletişim</a></li>
+      </ul>
+      <div class="nav__overlay-foot">
+        <a href="tel:+905493524426">0549 352 44 26</a>
+        <span>Feyzullah, Mimar Sinan Cd. No: 10/B · Maltepe / İstanbul</span>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <p class="page-hero__eyebrow" data-reveal>Ürünler</p>
+          <h1 class="page-hero__title" data-reveal>Mağazadan bir <em>seçki</em>.</h1>
+          <p class="page-hero__sub" data-reveal>
+            Trendyol mağazamızdan 24 ürün — fiyat etiketleri ve görseller olduğu gibi. Mağazaya
+            gelince çok daha fazlası vitrinde sizi bekliyor.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar" data-filter-bar role="toolbar" aria-label="Kategoriye göre süzme">
+            <button class="filter-bar__btn" type="button" data-filter="all" aria-pressed="true">Tümü</button>
+            <button class="filter-bar__btn" type="button" data-filter="ceket" aria-pressed="false">Ceket &amp; Trenç</button>
+            <button class="filter-bar__btn" type="button" data-filter="elbise" aria-pressed="false">Elbise</button>
+            <button class="filter-bar__btn" type="button" data-filter="tunik" aria-pressed="false">Tunik &amp; Bluz</button>
+            <button class="filter-bar__btn" type="button" data-filter="takim" aria-pressed="false">Takım</button>
+            <button class="filter-bar__btn" type="button" data-filter="pantolon" aria-pressed="false">Pantolon</button>
+            <button class="filter-bar__btn" type="button" data-filter="hediyelik" aria-pressed="false">Hediyelik</button>
+            <button class="filter-bar__btn" type="button" data-filter="aksesuar" aria-pressed="false">Aksesuar</button>
+          </div>
+
+          <div class="products" data-filter-grid data-reveal-stagger>
+            <article class="product" data-cat="ceket">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/margot-kadin-cepli-yandan-dugmeli-kot-trenc-kotu-mavi-p-991718952?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-01-handmade-elegance-margot-kadin-cepli-yandan-dugmeli-kot-tren.jpg" alt="Kadın Cepli Yandan Düğmeli Kot Trenç Kotu Mavi" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Kadın Cepli Yandan Düğmeli Kot Trenç Kotu Mavi</p>
+                <p class="product__price">1.000 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="ceket">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/kadin-ceket-tarz-sik-davet-tasli-ceket-stil-davet-kadin-ceketi-p-1075639840?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-02-handmade-elegance-kadin-ceket-tarz-sik-davet-tasli-ceket-sti.jpg" alt="KADIN CEKET - TARZ- ŞIK- DAVET-TAŞLI CEKET-STİL-DAVET-KADIN…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">KADIN CEKET - TARZ- ŞIK- DAVET-TAŞLI CEKET-STİL-DAVET-KADIN…</p>
+                <p class="product__price">1.999 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="hediyelik">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/hediyelik-sevimli-ponponlu-defter-cizgisiz-sert-kapak-planlama-sticker-spiral-defter-ve-kalemi-p-1096359871?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-03-handmade-elegance-hediyelik-sevimli-ponponlu-defter-cizgisiz.jpg" alt="Hediyelik Sevimli Ponponlu Defter-Çizgisiz-Sert Kapak-Planl…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Hediyelik Sevimli Ponponlu Defter-Çizgisiz-Sert Kapak-Planl…</p>
+                <p class="product__price">819 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="aksesuar">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/gomlek-dugme-el-orgusu-cicek-motifi-dugme-aksesuari-kiyafet-susleme-hirka-susleme-stil-orgu-1-adet-p-1057245219?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-04-handmade-elegance-gomlek-dugme-el-orgusu-cicek-motifi-dugme-.jpg" alt="Gömlek Düğme-El Örgüsü Çiçek Motifi-Düğme Aksesuarı-Kıyafet…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Gömlek Düğme-El Örgüsü Çiçek Motifi-Düğme Aksesuarı-Kıyafet…</p>
+                <p class="product__price">100 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="tunik">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/kadin-buyuk-beden-tunik-sik-bluz-tunik-rahat-kesim-cicekli-p-1110831782?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-05-handmade-elegance-kadin-buyuk-beden-tuni-k-sik-bluz-tuni-k-r.jpg" alt="KADIN BUYUK BEDEN TUNİK- ŞIK BLUZ TUNİK RAHAT KESİM ÇİÇEKLİ" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">KADIN BUYUK BEDEN TUNİK- ŞIK BLUZ TUNİK RAHAT KESİM ÇİÇEKLİ</p>
+                <p class="product__price">950 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="elbise">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/margot-drapeli-sifir-kol-sik-elbise-ozel-davet-dogumgunu-dugun-toren-sik-p-993903716?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-06-handmade-elegance-margot-drapeli-sifir-kol-sik-elbise-ozel-d.jpg" alt="Drapeli Sıfır Kol Şık Elbise-Özel Davet-Doğumgünü-Dü…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Drapeli Sıfır Kol Şık Elbise-Özel Davet-Doğumgünü-Dü…</p>
+                <p class="product__price">1.100 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="hediyelik">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/montessori-egitici-ahsap-duyu-panosu-4-adet-ahsap-8-farkli-doku-duyusal-gelisim-ve-oyun-seti-p-1138169414?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-07-handmade-elegance-montessori-egitici-ahsap-duyu-panosu-4-ade.jpg" alt="Montessori Eğitici Ahşap Duyu Panosu - 4 Adet ahşap -8 Fark…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Montessori Eğitici Ahşap Duyu Panosu - 4 Adet ahşap -8 Fark…</p>
+                <p class="product__price">2.200 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="hediyelik">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/hastane-odasi-susleme-hos-geldin-bebegim-konsepti-dogum-hediyesi-baby-shower-anne-bebek-p-1100357038?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-08-handmade-elegance-hastane-odasi-susleme-hos-geldin-bebegim-k.jpg" alt="Hastane Odası Süsleme – Hoş Geldin Bebeğim Konsepti – Doğum…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Hastane Odası Süsleme – Hoş Geldin Bebeğim Konsepti – Doğum…</p>
+                <p class="product__price">760 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="aksesuar">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/gomlek-dugme-el-orgusu-cicek-motifi-dugme-aksesuari-kiyafet-susleme-hirka-susleme-stil-orgu-2-li-p-1057242946?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-09-handmade-elegance-gomlek-dugme-el-orgusu-cicek-motifi-dugme-.jpg" alt="Gömlek Düğme-El Örgüsü Çiçek Motifi-Düğme Aksesuarı-Kıyafet…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Gömlek Düğme-El Örgüsü Çiçek Motifi-Düğme Aksesuarı-Kıyafet…</p>
+                <p class="product__price">150 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="hediyelik">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/ahsap-duyusal-kesif-panolari-bebek-ve-cocuklar-icin-dokunsal-algi-gelistirici-kit-4-adet-p-1138171595?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-10-handmade-elegance-ahsap-duyusal-kesif-panolari-bebek-ve-cocu.jpg" alt="Ahşap Duyusal Keşif Panoları - Bebek ve Çocuklar İçin Dokun…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Ahşap Duyusal Keşif Panoları - Bebek ve Çocuklar İçin Dokun…</p>
+                <p class="product__price">2.000 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="ceket">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/kadin-beyaz-ceket-yakasi-tasli-ceket-sik-zarif-davet-toren-tarz-stil-ceket-p-1075629868?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-11-handmade-elegance-kadin-beyaz-ceket-yakasi-tasli-ceket-sik-z.jpg" alt="KADIN BEYAZ CEKET-YAKASI TAŞLI CEKET-ŞIK-ZARİF-DAVET-TÖREN-…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">KADIN BEYAZ CEKET-YAKASI TAŞLI CEKET-ŞIK-ZARİF-DAVET-TÖREN-…</p>
+                <p class="product__price">1.999 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="aksesuar">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/gomlek-dugme-el-orgusu-cicek-motifi-dugme-aksesuari-kiyafet-susleme-hirka-susleme-stil-orgu-6-li-p-1057243847?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-12-handmade-elegance-gomlek-dugme-el-orgusu-cicek-motifi-dugme-.jpg" alt="Gömlek Düğme-El Örgüsü Çiçek Motifi-Düğme Aksesuarı-Kıyafet…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Gömlek Düğme-El Örgüsü Çiçek Motifi-Düğme Aksesuarı-Kıyafet…</p>
+                <p class="product__price">470 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="ceket">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/kadin-ceket-sik-zarif-tarz-kadin-giyim-ceket-p-1074363682?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-13-handmade-elegance-kadin-ceket-sik-zarif-tarz-kadin-giyim-cek.jpg" alt="Kadın Ceket-Şık-Zarif-Tarz-Kadın Giyim-Ceket" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Kadın Ceket-Şık-Zarif-Tarz-Kadın Giyim-Ceket</p>
+                <p class="product__price">1.999 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="hediyelik">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/hastane-odasi-susleme-hos-geldin-bebegim-konsepti-dogum-hediyesi-baby-shower-anne-bebek-p-1100357060?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-14-handmade-elegance-hastane-odasi-susleme-hos-geldin-bebegim-k.jpg" alt="Hastane Odası Süsleme – Hoş Geldin Bebeğim Konsepti – Doğum…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Hastane Odası Süsleme – Hoş Geldin Bebeğim Konsepti – Doğum…</p>
+                <p class="product__price">760 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="hediyelik">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/saglikli-tabak-cocuklar-icin-beslenme-bilinci-kazandiran-egitici-oyun-seti-p-1141562429?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-15-handmade-elegance-saglikli-tabak-cocuklar-i-cin-beslenme-bil.jpg" alt="Sağlıklı Tabak - Çocuklar İçin Beslenme Bilinci Kazandıran …" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Sağlıklı Tabak - Çocuklar İçin Beslenme Bilinci Kazandıran …</p>
+                <p class="product__price">449 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="pantolon">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/margot-fusya-saten-cizgili-kadin-pantolon-sik-pantolon-p-994441802?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-16-handmade-elegance-margot-fusya-saten-cizgili-kadin-pantolon-.jpg" alt="Fuşya Saten Çizgili Kadın Pantolon - Şık Pantolon" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Fuşya Saten Çizgili Kadın Pantolon - Şık Pantolon</p>
+                <p class="product__price">1.400 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="tunik">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/degaje-bluz-kadin-sik-davet-ofis-ozel-gun-bluz-p-994710192?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-17-handmade-elegance-degaje-bluz-kadin-sik-davet-ofi-s-ozel-gun.jpg" alt="DEGAJE BLUZ-KADIN ŞIK DAVET-OFİS-ÖZEL GÜN BLUZ" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">DEGAJE BLUZ-KADIN ŞIK DAVET-OFİS-ÖZEL GÜN BLUZ</p>
+                <p class="product__price">800 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="aksesuar">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/gomlek-dugme-el-orgusu-cicek-motifi-dugme-aksesuari-kiyafet-susleme-hirka-susleme-stil-orgu-1-adet-p-1057246364?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-18-handmade-elegance-gomlek-dugme-el-orgusu-cicek-motifi-dugme-.jpg" alt="Gömlek Düğme-El Örgüsü Çiçek Motifi-Düğme Aksesuarı-Kıyafet…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Gömlek Düğme-El Örgüsü Çiçek Motifi-Düğme Aksesuarı-Kıyafet…</p>
+                <p class="product__price">100 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="takim">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/margot-ikili-takim-standart-beden-40-52-beden-uyumlu-kadin-takim-p-991708292?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-19-handmade-elegance-margot-i-kili-takim-standart-beden-40-52-b.jpg" alt="İkili Takım-Standart Beden-40-52 Beden Uyumlu-Kadın …" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">İkili Takım-Standart Beden-40-52 Beden Uyumlu-Kadın …</p>
+                <p class="product__price">2.000 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="hediyelik">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/bebek-mevlut-ve-dogum-hediyelik-stickeri-isimli-kisisellestirilebilir-yapiskanli-etiket-30-adet-p-1138162727?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-20-handmade-elegance-bebek-mevlut-ve-dogum-hediyelik-stickeri-i.jpg" alt="Bebek Mevlüt ve Doğum Hediyelik Stickerı - İsimli Kişiselle…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Bebek Mevlüt ve Doğum Hediyelik Stickerı - İsimli Kişiselle…</p>
+                <p class="product__price">299 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="aksesuar">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/gomlek-dugme-el-orgusu-cicek-motifi-dugme-aksesuari-kiyafet-susleme-hirka-susleme-stil-orgu-1-adet-p-1057245217?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-21-handmade-elegance-gomlek-dugme-el-orgusu-cicek-motifi-dugme-.jpg" alt="Gömlek Düğme-El Örgüsü Çiçek Motifi-Düğme Aksesuarı-Kıyafet…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Gömlek Düğme-El Örgüsü Çiçek Motifi-Düğme Aksesuarı-Kıyafet…</p>
+                <p class="product__price">100 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="elbise">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/margot-kadin-elbise-yilan-derisi-desenli-sik-elbise-gece-elbise-mini-elbise-p-868916363?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-22-handmade-elegance-margot-kadin-elbise-yilan-derisi-desenli-s.jpg" alt="Margot - Kadın Elbise Yılan Derisi Desenli-Şık Elbise-Gece …" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Margot - Kadın Elbise Yılan Derisi Desenli-Şık Elbise-Gece …</p>
+                <p class="product__price">2.532 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="elbise">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/margot-suni-deri-gri-beyaz-dugmeli-kadin-elbise-sik-ve-modern-tasarim-p-889957984?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-23-handmade-elegance-margot-suni-deri-gri-beyaz-dugmeli-kadin-e.jpg" alt="Margot Suni Deri Gri Beyaz Düğmeli Kadın Elbise - Şık ve Mo…" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Margot Suni Deri Gri Beyaz Düğmeli Kadın Elbise - Şık ve Mo…</p>
+                <p class="product__price">1.000 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>
+            <article class="product" data-cat="takim">
+              <a class="product__media" href="https://www.trendyol.com/handmade-elegance/margot-kadin-yazlik-viskon-kumas-takim-2-li-set-yazlik-takim-p-963566720?boutiqueId=61&amp;merchantId=996449&amp;filterOverPriceListings=false&amp;sav=true" target="_blank" rel="noopener">
+                <img src="/images/product-24-handmade-elegance-margot-kadin-yazlik-viskon-kumas-takim-2-l.jpg" alt="Kadın Yazlık Viskon Kumaş Takım – 2’li Set-Yazlık Takım" loading="lazy" width="800" height="1000" />
+              </a>
+              <div class="product__body">
+                <p class="product__title">Kadın Yazlık Viskon Kumaş Takım – 2’li Set-Yazlık Takım</p>
+                <p class="product__price">2.000 <span class="product__price-currency">TL</span></p>
+                <span class="product__rule" aria-hidden="true"></span>
+                <span class="product__cta">Trendyol'da Görüntüle</span>
+              </div>
+            </article>          </div>
+        </div>
+      </section>
+
+      <!-- Trendyol promo -->
+      <section class="section section--deep">
+        <div class="container center-narrow">
+          <p class="section-eyebrow" data-reveal>Online Almak İster misiniz?</p>
+          <h2 class="section-heading" data-reveal style="color: var(--c-fg-on-deep); margin-inline: auto">
+            Trendyol mağazamızdan da satın alabilirsiniz.
+          </h2>
+          <p style="color: var(--c-fg-on-deep); max-width: 56ch; margin: 0 auto var(--sp-5)">
+            9.6 / 10 mağaza puanıyla, hızlı teslimat ve kargo bedava seçenekleriyle gönderiyoruz.
+          </p>
+          <a class="btn btn--on-dark" href="https://www.trendyol.com/magaza/m-a-r-g-o-t-m-996449" target="_blank" rel="noopener">
+            Trendyol Mağazasına Git
+            <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer__grid">
+          <div>
+            <span class="footer__brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 220 220" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M110 168 Q40 130 40 78 Q40 50 64 38 Q86 28 110 60 Q134 28 156 38 Q180 50 180 78 Q180 130 110 168 Z" />
+                <path d="M110 168 Q92 132 76 92 Q66 66 64 38" />
+                <path d="M110 168 V60" />
+                <path d="M110 168 Q128 132 144 92 Q154 66 156 38" />
+              </svg>
+            </span>
+            <p class="footer__tagline">Margot Butik — Maltepe'nin butiği. Tarzınız konuşulacak.</p>
+          </div>
+          <div>
+            <p class="footer__title">Mağaza</p>
+            <ul class="footer__list" role="list">
+              <li>Feyzullah, Mimar Sinan Cd. No: 10/B</li>
+              <li>34843 Maltepe / İstanbul</li>
+              <li><a href="tel:+905493524426">0549 352 44 26</a></li>
+              <li>Pzt – Cmt 09:00 – 20:00</li>
+            </ul>
+          </div>
+          <div>
+            <p class="footer__title">Bağlantılar</p>
+            <ul class="footer__list" role="list">
+              <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+              <li><a href="/urunler.html">Ürünler</a></li>
+              <li><a href="/iletisim.html">İletişim</a></li>
+              <li><a href="https://www.instagram.com/margotbutik/" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://www.trendyol.com/magaza/m-a-r-g-o-t-m-996449" target="_blank" rel="noopener">Trendyol Mağazası</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>© 2026 Margot Butik · Tüm hakları saklıdır.</span>
+          <span>Maltepe / İstanbul</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/script.js" defer></script>
+  </body>
+</html>
